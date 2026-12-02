@@ -98,7 +98,7 @@ const MODULE_RESOURCES = {
   },
   "M02": {
     lectureNotes:[{title:"Lecture Note 01",url:"https://docs.google.com/presentation/d/13g0Fy1bNraYs7sddrnkzlBsppXPmTqfF/edit?usp=sharing&ouid=101579419948226584343&rtpof=true&sd=true"}],
-     lectureNotes:[{title:"Lecture Note 01",url:"https://drive.google.com/file/d/1OxLNMRV7CkUq3BA6NmqjU1G9Uul_GdnV/view?usp=sharing"}],
+     lectureNotes:[{title:"Lecture Note 02",url:"https://drive.google.com/file/d/1OxLNMRV7CkUq3BA6NmqjU1G9Uul_GdnV/view?usp=sharing"}],
     assignments:[{title:"Assignment 01",url:"https://drive.google.com/"}]
   },
   "M03": {lectureNotes:[],assignments:[]},
