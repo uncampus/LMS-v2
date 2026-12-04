@@ -56,7 +56,11 @@ const MODULE_DATA = {
         "DIIT B12":{year:"2026",modules:COMMON_IT_DIP},
         "DIIT B13":{year:"2026",modules:COMMON_IT_DIP},
         "DIIT B14":{year:"2026",modules:COMMON_IT_DIP},
-        "DIIT B15":{year:"2026",modules:COMMON_IT_DIP}
+        "DIIT B15":{year:"2026",modules:COMMON_IT_DIP},
+        "DIIT B16":{year:"2026",modules:COMMON_IT_DIP},
+        "DIIT B17":{year:"2026",modules:COMMON_IT_DIP},
+        "DIIT B18":{year:"2026",modules:COMMON_IT_DIP},
+        "DIIT B19":{year:"2026",modules:COMMON_IT_DIP}
       },
       "HND Level":{
         "HND B01":{year:"2026",modules:COMMON_HND},
@@ -102,8 +106,8 @@ const MODULE_RESOURCES = {
   },
   "M03": {lectureNotes:[],assignments:[]},
   "M04": {lectureNotes:[],assignments:[
-     {title:"Practical 01",url:"https://drive.google.com/file/d/1kT1hfWDmG-2eIwjip8XSf3b8yIauLcLS/view?usp=sharing"}
-     //{title:"Practical 01",url:"https://drive.google.com/file/d/12PYBp37pnlNYj0FYsZc7jGLXFrFalFAe/view?usp=sharing"}
+     //{title:"Practical 01",url:"https://drive.google.com/file/d/1kT1hfWDmG-2eIwjip8XSf3b8yIauLcLS/view?usp=sharing"}
+     {title:"Practical 01",url:"https://drive.google.com/file/d/12PYBp37pnlNYj0FYsZc7jGLXFrFalFAe/view?usp=sharing"}
   ]},
   "M05": {lectureNotes:[],assignments:[]},
   "M06": {lectureNotes:[],
