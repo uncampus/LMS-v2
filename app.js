@@ -107,7 +107,8 @@ const MODULE_RESOURCES = {
   "M03": {lectureNotes:[],assignments:[]},
   "M04": {lectureNotes:[],assignments:[
      //{title:"Practical 01",url:"https://drive.google.com/file/d/1kT1hfWDmG-2eIwjip8XSf3b8yIauLcLS/view?usp=sharing"}
-     {title:"Practical 01",url:"https://drive.google.com/file/d/12PYBp37pnlNYj0FYsZc7jGLXFrFalFAe/view?usp=sharing"}
+     //{title:"Practical 01",url:"https://drive.google.com/file/d/12PYBp37pnlNYj0FYsZc7jGLXFrFalFAe/view?usp=sharing"}
+     {title:"Practical 01",url:"https://drive.google.com/file/d/1PQiHw5dQ02RkKrTxuDHHpMkg6ZwR4ZKc/view?usp=drive_link"}
   ]},
   "M05": {lectureNotes:[],assignments:[]},
   "M06": {lectureNotes:[],
