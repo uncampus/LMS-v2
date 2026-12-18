@@ -109,18 +109,18 @@ const MODULE_RESOURCES = {
      //{title:"Practical 01",url:"https://drive.google.com/file/d/1kT1hfWDmG-2eIwjip8XSf3b8yIauLcLS/view?usp=sharing"}
      //{title:"Practical 01",url:"https://drive.google.com/file/d/12PYBp37pnlNYj0FYsZc7jGLXFrFalFAe/view?usp=sharing"}
      //{title:"Practical 01",url:"https://drive.google.com/file/d/1PQiHw5dQ02RkKrTxuDHHpMkg6ZwR4ZKc/view?usp=drive_link"}
-     {title:"Practical 01",url:"https://drive.google.com/file/d/1YS0GB_QwKqVP_DoLgvOsJh7FOgulOrqy/view?usp=sharing"}
+     //{title:"Practical 01",url:"https://drive.google.com/file/d/1YS0GB_QwKqVP_DoLgvOsJh7FOgulOrqy/view?usp=sharing"}
   ]},
   "M05": {lectureNotes:[],assignments:[]},
   "M06": {lectureNotes:[],
                         //assignments:[{title:"Practical Exam",url:"https://drive.google.com/file/d/1fs5i7ktw0kINruJRN7_3guwbQUDeS5k6/view?usp=sharing"}]},
   "M07": {lectureNotes:[],
-          assignments:[{title:"Practical Exam",url:"https://drive.google.com/file/d/1zz882WZowVOjCen008gHNMxuRS1sOOmg/view?usp=sharing"}]},
+          //assignments:[{title:"Practical Exam",url:"https://drive.google.com/file/d/1zz882WZowVOjCen008gHNMxuRS1sOOmg/view?usp=sharing"}]},
   "M08": {lectureNotes:[],
-          assignments:[{title:"Practical Exam",url:"https://drive.google.com/file/d/1JG4413reGJ8uLMWb0eQlcvg4zMEDXQnJ/view?usp=sharing"}]},
+          //assignments:[{title:"Practical Exam",url:"https://drive.google.com/file/d/1JG4413reGJ8uLMWb0eQlcvg4zMEDXQnJ/view?usp=sharing"}]},
   "M09": {lectureNotes:[],assignments:[]},
   "M10": {lectureNotes:[],
-          assignments:[{title:"Practical Exam",url:"https://uncampus.github.io/assignmentWD/"}]},
+          //assignments:[{title:"Practical Exam",url:"https://uncampus.github.io/assignmentWD/"}]},
   "M11": {lectureNotes:[],assignments:[]},
   "M12": {lectureNotes:[],assignments:[]}
 };
