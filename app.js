@@ -113,14 +113,18 @@ const MODULE_RESOURCES = {
   ]},
   "M05": {lectureNotes:[],assignments:[]},
   "M06": {lectureNotes:[],
-                        //assignments:[{title:"Practical Exam",url:"https://drive.google.com/file/d/1fs5i7ktw0kINruJRN7_3guwbQUDeS5k6/view?usp=sharing"}]},
+                        //assignments:[{title:"Practical Exam",url:"https://drive.google.com/file/d/1fs5i7ktw0kINruJRN7_3guwbQUDeS5k6/view?usp=sharing"}]
+          },
   "M07": {lectureNotes:[],
-          //assignments:[{title:"Practical Exam",url:"https://drive.google.com/file/d/1zz882WZowVOjCen008gHNMxuRS1sOOmg/view?usp=sharing"}]},
+          //assignments:[{title:"Practical Exam",url:"https://drive.google.com/file/d/1zz882WZowVOjCen008gHNMxuRS1sOOmg/view?usp=sharing"}]
+          },
   "M08": {lectureNotes:[],
-          //assignments:[{title:"Practical Exam",url:"https://drive.google.com/file/d/1JG4413reGJ8uLMWb0eQlcvg4zMEDXQnJ/view?usp=sharing"}]},
+          //assignments:[{title:"Practical Exam",url:"https://drive.google.com/file/d/1JG4413reGJ8uLMWb0eQlcvg4zMEDXQnJ/view?usp=sharing"}]
+          },
   "M09": {lectureNotes:[],assignments:[]},
   "M10": {lectureNotes:[],
-          //assignments:[{title:"Practical Exam",url:"https://uncampus.github.io/assignmentWD/"}]},
+          //assignments:[{title:"Practical Exam",url:"https://uncampus.github.io/assignmentWD/"}]
+          },
   "M11": {lectureNotes:[],assignments:[]},
   "M12": {lectureNotes:[],assignments:[]}
 };
